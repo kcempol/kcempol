@@ -2,25 +2,6 @@
 
 I'm a computer science student at the University of Maryland, College Park, interested in full-stack software engineering, applied AI, computer vision, and healthcare technology.
 
-- 🔭 I'm contributing to App Dev Club's **People Portal**, a full-stack recruitment dashboard used by 400+ club members.
-- 🧠 I built **Local Scribe**, a private, on-device transcription and study-notes application using FastAPI, faster-whisper, SQLite, and Ollama.
-- 🌱 I'm currently strengthening my machine learning, computer vision, and systems programming skills.
-- 💬 Ask me about Python, FastAPI, React, TypeScript, OpenCV, or building practical software projects.
-- ⚡ Outside of tech, I enjoy soccer, weightlifting, cooking, and traveling.
-
-## Featured work
-
-### People Portal
-
-A team-built recruitment platform for the University of Maryland's App Dev Club. My contributions include a Python/FastAPI profile-photo screening service using OpenCV YuNet, a presigned Amazon S3 upload flow, backend security reviews, and React/TypeScript interface improvements.
-
-[Backend](https://github.com/kcempol/PeoplePortalServer) · [Frontend](https://github.com/kcempol/PeoplePortalUI) · [Deployment](https://github.com/kcempol/PeoplePortalDeploy)
-
-### Local Scribe
-
-A private, local-first application that records or uploads audio and video, creates searchable transcripts with faster-whisper, and generates transcript-grounded study notes with Ollama.
-
-## Tech stack
 
 ### Languages
 
